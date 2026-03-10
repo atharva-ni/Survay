@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.whl
+.installed.cfg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# Environment variables (secrets)
+.env
+*.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# PyTorch / ML artifacts
+*.pt
+*.pth
+*.bin
+*.onnx
+*.safetensors
+logs/
+runs/
+wandb/
+
+# Model checkpoints (large files — keep final model, ignore training checkpoints)
+results/checkpoint-*/
+
+# Cached data
+cache/
+*.cache
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+
+# IDEs
+.idea/
+*.iml
+
+# CSV outputs (optional — comment out if you want to track them)
+# nima.csv
+# Non-Survey-Papers.csv
+# Survey-Papers.csv
